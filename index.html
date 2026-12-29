@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Bài tập cuối khóa</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <header>
+        <nav>
+            <div class="pic">
+               <img src="logo.png" alt="logo">
+                <h4>Wintering Style</h4> 
+            </div>
+            <button class="khung" id="khung">
+                <span class="thanh"></span>
+                <span class="thanh"></span>
+                <span class="thanh"></span>
+            </button>
+            <div class="title1" id="title1">
+                <a href="#tinhnang">Tính năng</a>
+                <a href="#trainghiem">Trải nghiệm</a>
+                <a href="#dangki">Đăng ký tư vấn</a>
+            </div>
+            <a href="#dangki" id="btn0">Dùng thử miễn phí</a>
+            
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <p class="title">Miễn phí 14 ngày · Không cần thẻ tín dụng</p>
+            <h1>Quản lý công việc gọn gàng cho đội nhóm của bạn</h1>
+            <p>Tập trung mọi dự án, hạn chót và tiến độ vào một không gian duy nhất. <br>Giảm họp hành, tăng tốc hoàn thành công việc mỗi ngày.</p>
+            <div class="btn">
+                <a href="#dangki" id="hrbtn1">Đăng ký dùng thử ngay</a>
+                <a href="#trainghiem" id="hrbtn2">Xem cách hoạt động</a>
+            </div>
+        </section>
+        <section class="t1" id="tinhnang">
+            <p class="title">Tính năng cốt lõi</p>
+            <h2>Đủ dùng cho đội nhóm, không rườm rà</h2>
+            <div class="bang">
+                <div class="bangnh">
+                    <h3>Bảng Kanban trực quan</h3>
+                    <p>Kéo thả đầu việc theo từng giai đoạn, nắm rõ ai đang làm gì chỉ trong 5 giây.</p>
+                </div>
+                <div class="bangnh">
+                    <h3>Cộng tác thời gian thực</h3>
+                    <p>Bình luận trực tiếp trên từng công việc, đính kèm tài liệu và nhận thông báo tức thì.</p>
+                </div>
+                <div class="bangnh">
+                    <h3>Báo cáo tiến độ tự động</h3>
+                    <p>Tổng hợp tỷ lệ hoàn thành mỗi tuần giúp trưởng nhóm phát hiện sớm điểm nghẽn</p>
+                </div>
+            </div>
+        </section>
+        <section class="t2" id="trainghiem">
+            <p class="title">Trải nghiệm thực tế</p>
+            <h2>Các đội nhóm đang dùng Wintering Style như thế nào?</h2>
+            <div class="slides">
+                <div class="slide active">
+                    <p class="title">01 · Đội ngũ Sản phẩm</p>
+                    <h3>Giảm 40% thời gian họp cập nhật tiến độ hàng tuần</h3>
+                    <p>“Trước đây nhóm mình mất gần 2 tiếng mỗi sáng thứ Hai để điểm danh từng task. <br>Từ khi chuyển sang Wintering Style, mọi trạng thái đều minh bạch ngay trên bảng Kanban.”</p>
+                    <i>Nguyễn Minh Anh - Product Lead tại Kido Studio (14 thành viên)</i>
+                </div>
+                <div class="slide">
+                    <p class="title">02 · Agency Thiết kế</p>
+                    <h3>Theo dõi 12 dự án khách hàng cùng lúc không trễ deadline</h3>
+                    <p>“Mỗi dự án có lịch trình và checklist duyệt bài riêng. Khách hàng nhận cập <br> nhật rõ ràng mà đội ngũ không cần gửi hàng chục email qua lại.”</p>
+                    <i>Trần Quốc Bảo - Founder tại PixelCraft Agency (9 thành viên)</i>
+                </div>
+                <div class="slide">
+                    <p class="title">03 · Nhóm Phát triển Phần mềm</p>
+                    <h3>Lập kế hoạch Sprint gọn nhẹ, nhân sự mới làm quen trong 5 phút</h3>
+                    <p>“Chúng mình từng thử nhiều công cụ phức tạp nhưng mọi người ngại cập nhật. <br>Wintering Style tối giản vừa đủ nên 100% thành viên duy trì sử dụng mỗi ngày.”</p>
+                    <i>Lê Lan Phương - Tech Lead tại NovaTech (18 thành viên)</i>
+                </div>
+            </div>
+            <div class="controlsl">
+                <button type="button" id="Prev">← Trước</button>
+                <button type="button" id="Next">Sau →</button>
+            </div>
+        </section>
+        <section class="t3" id="dangki">
+            <div class="loichao">
+                <p class="title">Bắt đầu ngay</p>
+                <h2>Đăng ký dùng thử & nhận tư vấn miễn phí</h2>
+                <p id="chu">Để lại thông tin đội nhóm của bạn. Chuyên viên Flowly sẽ thiết lập sẵn không gian làm việc mẫu và gửi tài khoản dùng thử 14 ngày trong vòng 2 giờ.</p>
+                <ul type="none">
+                    <li>✓ Hỗ trợ nhập dữ liệu dự án có sẵn hoàn toàn miễn phí</li>
+                    <li>✓ Tự động lưu bản nháp khi bạn đang nhập (không lo mất khi tải lại trang)</li>
+                    <li>✓ Xem lại lịch sử yêu cầu đã gửi ngay trên trình duyệt</li>
+                </ul>
+            </div>
+            <div class="form">
+                <form>
+                    <label for="username">Họ và tên <span>*</span></label>
+                    <input type="text" id="username" name="username" placeholder="Nhập tên của bạn" required>
+                    <b id="errorName"></b>
+                    <label for="mail">Email công việc <span>*</span></label>
+                    <input type="email" id="mail" name="mail" placeholder="an@congty.vn" required>
+                    <b id="errorMail"></b>
+                    <label for="phone">Số điện thoại <span>*</span></label>
+                    <input type="text" id="phone" name="phone" placeholder="012345678" required>
+                    <b id="errorPhone"></b>
+
+                    <label for="people">Quy mô đội nhóm <span>*</span></label>
+                    <select name="people" id="people">
+                        <option value="Chọn quy mô">--- Chọn quy mô ---</option>
+                        <option value="1 - 5">1 - 5 người</option>
+                        <option value="6 - 15">6 - 15 người</option>
+                        <option value="16 - 50">16 - 50 người</option>
+                        <option value="Trên 50">Trên 50 người</option>
+                    </select>
+
+                    <label for="doanvan">Nhu cầu sử dụng <span>*</span></label>
+                    <textarea name="doanvan" id="doanvan" placeholder="Mô tả ngắn quy trình hoặc vấn đề đội nhóm bạn muốn giải quyết..."></textarea>
+
+                    <button id="check" type="button">Gửi yêu cầu dùng thử</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="theend">
+            <div class="trai">
+                <p>© 2026 Wintering Style. Nền tảng quản lý công việc cho đội nhóm nhỏ.</p>
+            </div>
+            <div class="phai">
+                <a href="#tinhnang">Tính năng</a>
+                <a href="#trainghiem">Trải nghiệm</a>
+                <a href="#dangki">Đăng ký tư vấn</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 
